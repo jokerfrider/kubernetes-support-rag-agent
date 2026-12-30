@@ -1,0 +1,8 @@
+version: 1.0.0
+# A minimum byte/character threshold would discard useful short definitions.
+# Empty and generator-only chunks are removed by the Markdown cleaner instead.
+min_chars: 1
+max_chars: 800
+overlap_chars: 100
+keep_code_blocks: true
+

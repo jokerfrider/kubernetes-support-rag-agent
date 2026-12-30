@@ -1,0 +1,13 @@
+.venv/
+.models/
+.cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+data/sessions/
+dist/
+release/
+*.log
+.DS_Store
+Thumbs.db
+

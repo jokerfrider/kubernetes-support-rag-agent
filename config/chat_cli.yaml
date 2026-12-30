@@ -1,0 +1,13 @@
+version: 1.0.0
+model: qwen3:4b
+ollama_base_url: http://127.0.0.1:11434
+top_k: 3
+candidate_k: 20
+num_ctx: 8192
+num_predict: 1024
+temperature: 0.1
+think: false
+max_history_turns: 4
+request_timeout_seconds: 180
+session_dir: data/sessions
+

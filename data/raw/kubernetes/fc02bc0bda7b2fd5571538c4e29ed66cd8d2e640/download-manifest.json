@@ -1,0 +1,81 @@
+{
+  "repository": "https://github.com/kubernetes/website",
+  "commit": "fc02bc0bda7b2fd5571538c4e29ed66cd8d2e640",
+  "license": "CC-BY-4.0",
+  "license_url": "https://github.com/kubernetes/website/blob/fc02bc0bda7b2fd5571538c4e29ed66cd8d2e640/LICENSE",
+  "retrieved_at": "2026-12-29",
+  "documents": [
+    {
+      "id": "k8s-pods",
+      "title": "Pod 概述",
+      "filename": "pods.md",
+      "source_path": "content/zh-cn/docs/concepts/workloads/pods/_index.md",
+      "source_url": "https://github.com/kubernetes/website/raw/fc02bc0bda7b2fd5571538c4e29ed66cd8d2e640/content/zh-cn/docs/concepts/workloads/pods/_index.md",
+      "sha256": "b1f88307a8b8542e10ec92211935a02852e6984153ad98daa703e14b019005d6",
+      "size_bytes": 53702
+    },
+    {
+      "id": "k8s-service",
+      "title": "Service",
+      "filename": "service.md",
+      "source_path": "content/zh-cn/docs/concepts/services-networking/service.md",
+      "source_url": "https://github.com/kubernetes/website/raw/fc02bc0bda7b2fd5571538c4e29ed66cd8d2e640/content/zh-cn/docs/concepts/services-networking/service.md",
+      "sha256": "5b934b913ea92567c95c0976e486b0e6af27485f7938ada8651eb83abafab521",
+      "size_bytes": 89170
+    },
+    {
+      "id": "k8s-dns-service",
+      "title": "DNS for Services and Pods",
+      "filename": "dns-pod-service.md",
+      "source_path": "content/zh-cn/docs/concepts/services-networking/dns-pod-service.md",
+      "source_url": "https://github.com/kubernetes/website/raw/fc02bc0bda7b2fd5571538c4e29ed66cd8d2e640/content/zh-cn/docs/concepts/services-networking/dns-pod-service.md",
+      "sha256": "0993b5658a3963b405d61f451e60d30594e6a64571e7a912c9ae7bb8632552d4",
+      "size_bytes": 29174
+    },
+    {
+      "id": "k8s-volumes",
+      "title": "Volumes",
+      "filename": "volumes.md",
+      "source_path": "content/zh-cn/docs/concepts/storage/volumes.md",
+      "source_url": "https://github.com/kubernetes/website/raw/fc02bc0bda7b2fd5571538c4e29ed66cd8d2e640/content/zh-cn/docs/concepts/storage/volumes.md",
+      "sha256": "1d9c59aeaa0867bc687338ef8c741e85ba9968afe0348b4ee4c599aaf36d1512",
+      "size_bytes": 101474
+    },
+    {
+      "id": "k8s-persistent-volumes",
+      "title": "Persistent Volumes",
+      "filename": "persistent-volumes.md",
+      "source_path": "content/zh-cn/docs/concepts/storage/persistent-volumes.md",
+      "source_url": "https://github.com/kubernetes/website/raw/fc02bc0bda7b2fd5571538c4e29ed66cd8d2e640/content/zh-cn/docs/concepts/storage/persistent-volumes.md",
+      "sha256": "8f25c2407672d27f2edcbc89826b686847292d60c3d3def4fc3594dd6d6e59c2",
+      "size_bytes": 96727
+    },
+    {
+      "id": "k8s-service-account",
+      "title": "ServiceAccounts",
+      "filename": "configure-service-account.md",
+      "source_path": "content/zh-cn/docs/tasks/configure-pod-container/configure-service-account.md",
+      "source_url": "https://github.com/kubernetes/website/raw/fc02bc0bda7b2fd5571538c4e29ed66cd8d2e640/content/zh-cn/docs/tasks/configure-pod-container/configure-service-account.md",
+      "sha256": "8687da5f6f56049ce651cfca45b313165977d614e6a4b5917502602e99afaea1",
+      "size_bytes": 38759
+    },
+    {
+      "id": "k8s-rbac",
+      "title": "RBAC Authorization",
+      "filename": "rbac.md",
+      "source_path": "content/zh-cn/docs/reference/access-authn-authz/rbac.md",
+      "source_url": "https://github.com/kubernetes/website/raw/fc02bc0bda7b2fd5571538c4e29ed66cd8d2e640/content/zh-cn/docs/reference/access-authn-authz/rbac.md",
+      "sha256": "791afa547f74a375e8f0b7d2129fb1cb8f8128d4f12baed2cfb7e9d176816b2d",
+      "size_bytes": 87801
+    },
+    {
+      "id": "k8s-network-policies",
+      "title": "Network Policies",
+      "filename": "network-policies.md",
+      "source_path": "content/zh-cn/docs/concepts/services-networking/network-policies.md",
+      "source_url": "https://github.com/kubernetes/website/raw/fc02bc0bda7b2fd5571538c4e29ed66cd8d2e640/content/zh-cn/docs/concepts/services-networking/network-policies.md",
+      "sha256": "96cefdec995097a6671ec473811308af94d4d780d9d35e35e227ad16e5d2e750",
+      "size_bytes": 44147
+    }
+  ]
+}

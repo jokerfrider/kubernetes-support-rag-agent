@@ -1,0 +1,18 @@
+version: 1.0.0
+experiment: sag2_like_local_no_jev
+candidate_k: 100
+seed_k: 10
+expansion_term_limit: 20
+result_k: 10
+rrf_k: 60
+expansion_weight: 0.5
+protection_top_k: 5
+max_hops_variants:
+  - 0
+  - 1
+  - 2
+metric_ks:
+  - 1
+  - 3
+  - 5
+

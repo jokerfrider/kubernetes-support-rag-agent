@@ -1,0 +1,7 @@
+version: 1.0.0
+host: 127.0.0.1
+port: 8010
+chat_config: config/chat_cli.yaml
+max_message_chars: 4000
+max_sessions: 100
+

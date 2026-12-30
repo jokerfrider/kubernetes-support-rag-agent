@@ -1,0 +1,7 @@
+# The baseline run inherited torch 2.13.0+cpu from the host environment.
+torch==2.13.0
+transformers==5.27.1
+tokenizers==0.23.3
+safetensors==0.8.0
+numpy==2.5.2
+

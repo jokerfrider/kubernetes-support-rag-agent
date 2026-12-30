@@ -1,0 +1,14 @@
+version: 1.0.0
+fusion: reciprocal_rank_fusion
+rrf_k: 60
+component_top_k: 20
+weights:
+  bm25: 1.0
+  dense: 1.0
+max_k: 10
+metrics_k:
+  - 1
+  - 3
+  - 5
+include_history: false
+

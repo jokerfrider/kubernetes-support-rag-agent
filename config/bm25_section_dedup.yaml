@@ -1,0 +1,12 @@
+version: 1.0.0
+method: bm25_section_dedup
+candidate_top_k: 20
+output_top_k: 10
+dedup_key:
+  - doc_id
+  - section_id
+metric_ks:
+  - 1
+  - 3
+  - 5
+

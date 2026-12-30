@@ -1,0 +1,18 @@
+version: 1.0.0
+split: development
+question_ids:
+  - V2-DEV-028
+  - V2-DEV-029
+  - V2-DEV-030
+  - V2-DEV-031
+  - V2-DEV-032
+verified_tenants:
+  V2-DEV-028: T-1002
+  V2-DEV-029: T-1002
+  V2-DEV-030: T-1001
+  V2-DEV-031: T-1001
+  V2-DEV-032: T-1001
+tool_name_map:
+  get_mock_ticket_status: get_ticket_status
+  list_mock_tickets_by_tenant: list_my_tickets
+

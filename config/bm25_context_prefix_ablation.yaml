@@ -1,0 +1,15 @@
+version: 1.0.0
+experiment: contextual_prefix_ablation
+candidate_top_k: 20
+output_top_k: 10
+bm25_k1: 1.5
+bm25_b: 0.75
+modes:
+  - body_only
+  - section_path_body
+  - title_section_path_body
+metric_ks:
+  - 1
+  - 3
+  - 5
+
