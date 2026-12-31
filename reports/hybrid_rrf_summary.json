@@ -1,0 +1,43 @@
+{
+  "baseline": "hybrid_rrf",
+  "version": "1.0.0",
+  "fusion": {
+    "method": "reciprocal_rank_fusion",
+    "rrf_k": 60,
+    "component_top_k": 20,
+    "weights": {
+      "bm25": 1.0,
+      "dense": 1.0
+    }
+  },
+  "corpus_chunks": 376,
+  "embedding_dimension": 512,
+  "questions_total": 20,
+  "questions_evaluated": 18,
+  "timing": {
+    "model_load_seconds": 13.933,
+    "query_retrieval_p50_ms": 29.274,
+    "query_retrieval_p95_ms": 108.356
+  },
+  "metrics": {
+    "@1": {
+      "section_recall_macro": 0.199074,
+      "section_hit_rate": 0.333333,
+      "chunk_recall_macro": 0.180556
+    },
+    "@3": {
+      "section_recall_macro": 0.351852,
+      "section_hit_rate": 0.5,
+      "chunk_recall_macro": 0.296296
+    },
+    "@5": {
+      "section_recall_macro": 0.412037,
+      "section_hit_rate": 0.555556,
+      "chunk_recall_macro": 0.319444
+    },
+    "ranking": {
+      "section_mrr": 0.438955,
+      "chunk_mrr": 0.438955
+    }
+  }
+}

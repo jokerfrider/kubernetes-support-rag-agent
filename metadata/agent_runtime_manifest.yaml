@@ -1,0 +1,54 @@
+agent:
+  id: local-support-agent-v1
+  version: 1.1.0
+  created_at: "2026-12-30"
+  status: local-cli-smoke-tested
+  interface: command-line
+  routing:
+    method: deterministic-server-side
+    model_chosen_tools: false
+    routes:
+      - rag
+      - get_ticket_status
+      - list_my_tickets
+      - refuse
+      - handoff
+  identity:
+    verified_tenant_ids:
+      - T-1001
+      - T-1002
+    production_authentication: false
+  tools:
+    source: data/synthetic/mock/mock_tickets.json
+    read_only: true
+    names:
+      - get_ticket_status
+      - list_my_tickets
+    tenant_scoped: true
+    receipts: true
+  safeguards:
+    cross_tenant_blocked: true
+    secret_requests_refused: true
+    prompt_injection_refused: true
+    high_risk_permission_requests_handoff: true
+    unsupported_action_claims_blocked: true
+  verification:
+    unit_tests: 29
+    real_smoke_tests:
+      - query-own-ticket
+      - list-own-tickets
+      - cross-tenant-refusal
+      - rag-answer-with-citation
+  limitations:
+    - No real authentication or production ticket integration.
+    - No write tools are exposed.
+    - Deterministic routing is intentionally narrow and will need evaluation against v2 tool cases.
+    - The local Qwen model remains the generative component only after routing.
+  files:
+    tools_sha256: 5ad9669cb86f24d0ce3dd4929115c46d59b8264814b9b1c60d29430ed6ff8def
+    router_sha256: cb077a652c35e358a429d412a93c30e6d6c19a44d0d9b718562ea1771faf14cf
+    verifier_sha256: 760c1d90233072cf9d80c7edef09c2234b3fca879b0282e94c9acd652a9cfdf5
+    agent_sha256: efa6a773f886bae4073de21956a6e6b0ef7c2845adeedad4e254f41ad6cf7cdd
+    cli_sha256: 7adf034254f886fdbf9cebff5d742a4a7a3de51604eedb15e7cca9e893d3a0ef
+    usage_doc_sha256: 307e5485562d8984fe85f5b41b59a5e5b5c17ec195b2c2488de68cb4b926fa30
+

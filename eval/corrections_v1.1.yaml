@@ -1,0 +1,50 @@
+candidate_version: 1.1.0
+status: pending-independent-review
+source_questions: eval/questions.jsonl
+corrections:
+  - question_id: PILOT-001
+    action: add
+    evidence:
+      doc_id: k8s-service-account
+      heading: 使用默认的服务账号访问 API 服务器
+      anchor: use-the-default-service-account-to-access-the-api-server
+    reason: >-
+      本节直接说明未指定 ServiceAccount 时 Kubernetes 会分配命名空间中的
+      default ServiceAccount。
+
+  - question_id: PILOT-003
+    action: add
+    evidence:
+      doc_id: k8s-service
+      heading: Kubernetes 中的 Service
+      anchor: services-in-kubernetes
+    reason: >-
+      本节直接说明 Service 对应的 Pod 集合通常由用户定义的选择算符确定。
+
+  - question_id: PILOT-006
+    action: add
+    evidence:
+      doc_id: k8s-persistent-volumes
+      heading: 保留（Retain）
+      anchor: retain
+    reason: >-
+      该子节直接说明删除 PVC 后 Retain 保留卷和数据的行为。
+
+  - question_id: PILOT-006
+    action: add
+    evidence:
+      doc_id: k8s-persistent-volumes
+      heading: 删除（Delete）
+      anchor: delete
+    reason: >-
+      该子节直接说明 Delete 删除 PersistentVolume 和关联存储资产的行为。
+
+  - question_id: PILOT-020
+    action: add
+    evidence:
+      doc_id: SOP-SUP-001
+      heading: C. 新权限或临时权限申请
+      anchor: null
+    reason: >-
+      该节直接说明 Agent 不得修改 RoleBinding，并必须把权限申请转交租户管理员审批。
+

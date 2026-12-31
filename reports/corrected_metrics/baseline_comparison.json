@@ -1,0 +1,57 @@
+{
+  "identity": "(doc_id, section_id)",
+  "source_evaluation": "frozen 1.0.0",
+  "methods": {
+    "bm25": {
+      "@1": {
+        "section_recall_macro": 0.180556,
+        "section_hit_rate": 0.277778
+      },
+      "@3": {
+        "section_recall_macro": 0.328704,
+        "section_hit_rate": 0.555556
+      },
+      "@5": {
+        "section_recall_macro": 0.453704,
+        "section_hit_rate": 0.722222
+      },
+      "ranking": {
+        "section_mrr": 0.44914
+      }
+    },
+    "dense": {
+      "@1": {
+        "section_recall_macro": 0.166667,
+        "section_hit_rate": 0.277778
+      },
+      "@3": {
+        "section_recall_macro": 0.236111,
+        "section_hit_rate": 0.333333
+      },
+      "@5": {
+        "section_recall_macro": 0.388889,
+        "section_hit_rate": 0.5
+      },
+      "ranking": {
+        "section_mrr": 0.350926
+      }
+    },
+    "hybrid_rrf": {
+      "@1": {
+        "section_recall_macro": 0.194444,
+        "section_hit_rate": 0.333333
+      },
+      "@3": {
+        "section_recall_macro": 0.347222,
+        "section_hit_rate": 0.5
+      },
+      "@5": {
+        "section_recall_macro": 0.37963,
+        "section_hit_rate": 0.555556
+      },
+      "ranking": {
+        "section_mrr": 0.438955
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+evaluation_candidates:
+  - id: pilot-v1.1-candidate
+    version: 1.1.0
+    created_at: "2026-12-29"
+    status: pending-independent-review
+    base_questions: eval/questions.jsonl
+    corrections_file: eval/corrections_v1.1.yaml
+    candidate_questions_file: eval/questions.v1.1-candidate.jsonl
+    candidate_questions_sha256: 0627ffe2f505403409111ee9ad6aa530ddbd9c21352c42df4445c9eb11363454
+    mapped_questions_file: eval/questions.v1.1-candidate.mapped.jsonl
+    mapped_questions_sha256: d8767b358309edd8620ad3bb422e6e0cb320e29b3e9ab0a5cd1262f37f8bc419
+    changed_question_ids:
+      - PILOT-001
+      - PILOT-003
+      - PILOT-006
+      - PILOT-020
+    added_evidence_count: 5
+    frozen_baseline_changed: false
+

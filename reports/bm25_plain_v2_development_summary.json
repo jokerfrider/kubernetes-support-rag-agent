@@ -1,0 +1,41 @@
+{
+  "baseline": "bm25_plain",
+  "version": "1.0.0",
+  "parameters": {
+    "candidate_top_k": 20,
+    "output_top_k": 10,
+    "dedup_key": null,
+    "bm25_k1": 1.5,
+    "bm25_b": 0.75
+  },
+  "corpus_chunks": 1188,
+  "question_split": "development",
+  "questions_total": 32,
+  "questions_evaluated": 26,
+  "timing": {
+    "query_retrieval_p50_ms": 28.553,
+    "query_retrieval_p95_ms": 34.281
+  },
+  "deduplication": {
+    "input_candidates": 640,
+    "returned_candidates": 320,
+    "removed_duplicate_section_candidates": 0
+  },
+  "metrics": {
+    "@1": {
+      "section_recall_macro": 0.634615,
+      "section_hit_rate": 0.769231
+    },
+    "@3": {
+      "section_recall_macro": 0.814103,
+      "section_hit_rate": 0.961538
+    },
+    "@5": {
+      "section_recall_macro": 0.814103,
+      "section_hit_rate": 0.961538
+    },
+    "ranking": {
+      "section_mrr": 0.844551
+    }
+  }
+}

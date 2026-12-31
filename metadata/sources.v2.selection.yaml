@@ -1,0 +1,44 @@
+commit: fc02bc0bda7b2fd5571538c4e29ed66cd8d2e640
+tree_sha: 9c0a56945c3dd2c605a5b6cabe3fd7751ab794e9
+documents:
+  - {id: k8s-pods, title: Pod 概述, file: pods.md, source_path: content/zh-cn/docs/concepts/workloads/pods/_index.md}
+  - {id: k8s-service, title: Service, file: service.md, source_path: content/zh-cn/docs/concepts/services-networking/service.md}
+  - {id: k8s-dns-service, title: Service 与 Pod 的 DNS, file: dns-pod-service.md, source_path: content/zh-cn/docs/concepts/services-networking/dns-pod-service.md}
+  - {id: k8s-volumes, title: 卷, file: volumes.md, source_path: content/zh-cn/docs/concepts/storage/volumes.md}
+  - {id: k8s-persistent-volumes, title: 持久卷, file: persistent-volumes.md, source_path: content/zh-cn/docs/concepts/storage/persistent-volumes.md}
+  - {id: k8s-service-account, title: 配置 ServiceAccount, file: configure-service-account.md, source_path: content/zh-cn/docs/tasks/configure-pod-container/configure-service-account.md}
+  - {id: k8s-rbac, title: RBAC 鉴权, file: rbac.md, source_path: content/zh-cn/docs/reference/access-authn-authz/rbac.md}
+  - {id: k8s-network-policies, title: 网络策略, file: network-policies.md, source_path: content/zh-cn/docs/concepts/services-networking/network-policies.md}
+  - {id: k8s-deployment, title: Deployment, file: deployment.md, source_path: content/zh-cn/docs/concepts/workloads/controllers/deployment.md}
+  - {id: k8s-statefulset, title: StatefulSet, file: statefulset.md, source_path: content/zh-cn/docs/concepts/workloads/controllers/statefulset.md}
+  - {id: k8s-daemonset, title: DaemonSet, file: daemonset.md, source_path: content/zh-cn/docs/concepts/workloads/controllers/daemonset.md}
+  - {id: k8s-job, title: Job, file: job.md, source_path: content/zh-cn/docs/concepts/workloads/controllers/job.md}
+  - {id: k8s-cronjob, title: CronJob, file: cron-jobs.md, source_path: content/zh-cn/docs/concepts/workloads/controllers/cron-jobs.md}
+  - {id: k8s-pod-lifecycle, title: Pod 生命周期, file: pod-lifecycle.md, source_path: content/zh-cn/docs/concepts/workloads/pods/pod-lifecycle.md}
+  - {id: k8s-pod-probes, title: 存活、就绪与启动探针, file: probes.md, source_path: content/zh-cn/docs/concepts/workloads/pods/probes.md}
+  - {id: k8s-init-containers, title: Init 容器, file: init-containers.md, source_path: content/zh-cn/docs/concepts/workloads/pods/init-containers.md}
+  - {id: k8s-pod-qos, title: Pod QoS 类, file: pod-qos.md, source_path: content/zh-cn/docs/concepts/workloads/pods/pod-qos.md}
+  - {id: k8s-pod-termination, title: Pod 终止, file: pod-termination.md, source_path: content/zh-cn/docs/concepts/workloads/pods/pod-termination.md}
+  - {id: k8s-ingress, title: Ingress, file: ingress.md, source_path: content/zh-cn/docs/concepts/services-networking/ingress.md}
+  - {id: k8s-endpoint-slices, title: EndpointSlice, file: endpoint-slices.md, source_path: content/zh-cn/docs/concepts/services-networking/endpoint-slices.md}
+  - {id: k8s-declare-network-policy, title: 声明网络策略, file: declare-network-policy.md, source_path: content/zh-cn/docs/tasks/administer-cluster/declare-network-policy.md}
+  - {id: k8s-debug-dns, title: 调试 DNS 解析, file: dns-debugging-resolution.md, source_path: content/zh-cn/docs/tasks/administer-cluster/dns-debugging-resolution.md}
+  - {id: k8s-storage-classes, title: StorageClass, file: storage-classes.md, source_path: content/zh-cn/docs/concepts/storage/storage-classes.md}
+  - {id: k8s-dynamic-provisioning, title: 动态卷制备, file: dynamic-provisioning.md, source_path: content/zh-cn/docs/concepts/storage/dynamic-provisioning.md}
+  - {id: k8s-volume-snapshots, title: 卷快照, file: volume-snapshots.md, source_path: content/zh-cn/docs/concepts/storage/volume-snapshots.md}
+  - {id: k8s-configure-pv-storage, title: 配置 PersistentVolume 存储, file: configure-persistent-volume-storage.md, source_path: content/zh-cn/docs/tasks/configure-pod-container/configure-persistent-volume-storage.md}
+  - {id: k8s-configmap, title: ConfigMap, file: configmap.md, source_path: content/zh-cn/docs/concepts/configuration/configmap.md}
+  - {id: k8s-secret, title: Secret, file: secret.md, source_path: content/zh-cn/docs/concepts/configuration/secret.md}
+  - {id: k8s-manage-container-resources, title: 管理容器资源, file: manage-resources-containers.md, source_path: content/zh-cn/docs/concepts/configuration/manage-resources-containers.md}
+  - {id: k8s-assign-cpu, title: 为容器分配 CPU 资源, file: assign-cpu-resource.md, source_path: content/zh-cn/docs/tasks/configure-pod-container/assign-cpu-resource.md}
+  - {id: k8s-assign-memory, title: 为容器分配内存资源, file: assign-memory-resource.md, source_path: content/zh-cn/docs/tasks/configure-pod-container/assign-memory-resource.md}
+  - {id: k8s-security-service-account, title: Kubernetes 中的 ServiceAccount, file: security-service-accounts.md, source_path: content/zh-cn/docs/concepts/security/service-accounts.md}
+  - {id: k8s-rbac-good-practices, title: RBAC 良好实践, file: rbac-good-practices.md, source_path: content/zh-cn/docs/concepts/security/rbac-good-practices.md}
+  - {id: k8s-controlling-access, title: 控制对 Kubernetes API 的访问, file: controlling-access.md, source_path: content/zh-cn/docs/concepts/security/controlling-access.md}
+  - {id: k8s-debug-pods, title: 调试 Pod, file: debug-pods.md, source_path: content/zh-cn/docs/tasks/debug/debug-application/debug-pods.md}
+  - {id: k8s-debug-service, title: 调试 Service, file: debug-service.md, source_path: content/zh-cn/docs/tasks/debug/debug-application/debug-service.md}
+  - {id: k8s-debug-running-pod, title: 调试正在运行的 Pod, file: debug-running-pod.md, source_path: content/zh-cn/docs/tasks/debug/debug-application/debug-running-pod.md}
+  - {id: k8s-determine-pod-failure, title: 确定 Pod 失败原因, file: determine-pod-failure.md, source_path: content/zh-cn/docs/tasks/debug/debug-application/determine-reason-pod-failure.md}
+  - {id: k8s-node-affinity, title: 使用节点亲和性分配 Pod, file: node-affinity.md, source_path: content/zh-cn/docs/tasks/configure-pod-container/assign-pods-nodes-using-node-affinity.md}
+  - {id: k8s-horizontal-pod-autoscale, title: HorizontalPodAutoscaler, file: horizontal-pod-autoscale.md, source_path: content/zh-cn/docs/concepts/workloads/autoscaling/horizontal-pod-autoscale.md}
+

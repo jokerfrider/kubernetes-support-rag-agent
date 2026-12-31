@@ -1,0 +1,10 @@
+{
+  "questions": 20,
+  "questions_with_gold_sections": 18,
+  "questions_without_gold_sections": 2,
+  "gold_section_links": 39,
+  "gold_chunk_links": 55,
+  "ambiguous_evidence_mappings": [],
+  "granularity": "section-level source labels mapped to all chunks in the section",
+  "output": "eval\\questions.v1.1-candidate.mapped.jsonl"
+}

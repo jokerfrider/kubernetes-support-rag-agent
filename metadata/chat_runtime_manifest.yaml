@@ -1,0 +1,46 @@
+runtime:
+  id: local-support-chat-cli-v1
+  version: 1.0.0
+  created_at: "2026-12-30"
+  status: local-cli-smoke-tested
+  interface: command-line
+  retrieval:
+    corpus: kubernetes-enterprise-support-v2
+    chunks: 1188
+    method: bm25-section-dedup
+    generation_top_k: 3
+  generation:
+    provider: ollama
+    base_url: http://127.0.0.1:11434
+    model: qwen3:4b
+    model_size_gb: 2.5
+    ollama_version: 0.40.26
+    think: false
+    num_ctx: 8192
+    structured_output: true
+  conversation:
+    history_turns: 4
+    follow_up_retrieval_rewrite: deterministic
+    session_storage: data/sessions
+    session_directory_gitignored: true
+  safeguards:
+    evidence_only_prompt: true
+    citation_validation: true
+    invalid_citation_warning: true
+    no_evidence_refusal: true
+    external_api_called: false
+    tools_enabled: false
+  known_limitations:
+    - qwen3:4b may still overgeneralize a special-case document.
+    - citation validation checks numbering, not semantic entailment.
+    - no identity verification or ticket tools yet.
+    - no safety gate or trajectory verifier yet.
+  files:
+    config: config/chat_cli.yaml
+    config_sha256: 7d0a15ce0404d23199b46da5642a47f74b8794e1e061ae79341af00bc1c6ecd7
+    retriever_sha256: 0996816bf7c5d3b0e8f8dbdb99ca2ecb6813a1522d76be5189db3e2c1f9f1ea4
+    ollama_client_sha256: d16e7514bf888a3af0b3bfbd9969cecbd837e7c7f64566eac9a09627f5c0fd90
+    citation_check_sha256: 4cb37bf2d4462bcf5bfb5b0f28107457a9b65637c81443b5801195f0493d57ee
+    rag_chat_sha256: 7ecf7f5c40f1fdf1dddb35f43d1b38fd376e3ec2b2ffe6d840b9f208cf00ea17
+    cli_sha256: f4125d2a19d792084b96f4adcb9c40cfaf1c2be1d75dbbc9902c1860d6f307c6
+    usage_doc_sha256: b7967e01d68a91f00e08e0439ec59831d0fd267a4a07326948c3e4a8a74133c7

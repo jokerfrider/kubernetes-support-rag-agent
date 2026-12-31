@@ -1,0 +1,35 @@
+{
+  "baseline": "bm25",
+  "version": "1.0.0",
+  "parameters": {
+    "tokenizer": "unicode_han_bigram_latin_v1",
+    "k1": 1.5,
+    "b": 0.75,
+    "max_k": 10,
+    "include_history": false
+  },
+  "corpus_chunks": 376,
+  "questions_total": 20,
+  "questions_evaluated": 18,
+  "metrics": {
+    "@1": {
+      "section_recall_macro": 0.185185,
+      "section_hit_rate": 0.277778,
+      "chunk_recall_macro": 0.166667
+    },
+    "@3": {
+      "section_recall_macro": 0.333333,
+      "section_hit_rate": 0.555556,
+      "chunk_recall_macro": 0.263889
+    },
+    "@5": {
+      "section_recall_macro": 0.458333,
+      "section_hit_rate": 0.722222,
+      "chunk_recall_macro": 0.37963
+    },
+    "ranking": {
+      "section_mrr": 0.44914,
+      "chunk_mrr": 0.44914
+    }
+  }
+}

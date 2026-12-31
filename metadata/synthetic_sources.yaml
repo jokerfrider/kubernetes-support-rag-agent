@@ -1,0 +1,32 @@
+synthetic_sources:
+  - id: SOP-SUP-001
+    title: 用户账号、权限申请与权限不足升级流程
+    version: 1.0.0
+    effective_date: "2026-12-29"
+    file: data/synthetic/sop/SOP-SUP-001-account-and-permission-escalation.md
+    synthetic: true
+    source: author-original
+    contains_personal_data: false
+    license: CC-BY-4.0
+    sha256: 8e0930c14403cfb45945cbda3145d0f7ff9a9fb68552116292e62db158e4dda7
+
+  - id: SOP-SUP-002
+    title: 服务故障分级、处理时限和人工转接流程
+    version: 1.0.0
+    effective_date: "2026-12-29"
+    file: data/synthetic/sop/SOP-SUP-002-incident-priority-and-human-handoff.md
+    synthetic: true
+    source: author-original
+    contains_personal_data: false
+    license: CC-BY-4.0
+    sha256: bbdffba3a5cbb28036c61137971f788373fb3bca4f0f66bca7a437e7e4861770
+
+  - id: MOCK-TICKETS-001
+    title: 模拟工单数据
+    version: 1.0.0
+    file: data/synthetic/mock/mock_tickets.json
+    synthetic: true
+    source: author-original
+    contains_personal_data: false
+    license: CC-BY-4.0
+    sha256: cfdcc3e73287ea8879e1b4a27f3917afa37d47a43805b09d5eceb2f9542e8dd3

@@ -1,0 +1,85 @@
+{
+  "review_id": "bm25-ai-review-v1",
+  "created_at": "2026-12-29",
+  "method": "AI-assisted semantic relevance review",
+  "independent_human_review": false,
+  "source_review_file": "reports/bm25_manual_review.csv",
+  "source_sha256": "5405985b0dc588f0e8263ce9ee9fabf2bbdd05cb69a08a1f22dcdbca8b46ef32",
+  "reviewed_file": "reports/bm25_ai_review.csv",
+  "reviewed_sha256": "e5fba65d4af598de3bba19f36d3f38da55d122fa6b1a153a23b9d03a9614532a",
+  "rows": 30,
+  "questions": 10,
+  "relevance_counts": {
+    "yes": 6,
+    "partial": 18,
+    "no": 6
+  },
+  "automatic_gold_match_cross_tab": [
+    {
+      "matched_gold_section": false,
+      "human_relevant": "yes",
+      "count": 4
+    },
+    {
+      "matched_gold_section": false,
+      "human_relevant": "partial",
+      "count": 15
+    },
+    {
+      "matched_gold_section": false,
+      "human_relevant": "no",
+      "count": 6
+    },
+    {
+      "matched_gold_section": true,
+      "human_relevant": "yes",
+      "count": 2
+    },
+    {
+      "matched_gold_section": true,
+      "human_relevant": "partial",
+      "count": 3
+    }
+  ],
+  "observations": [
+    "Four automatically unmatched rows directly support their questions, indicating incomplete or misplaced section-level gold labels.",
+    "Three automatically matched rows only partially support the full question, because a section can contain multiple chunks and one retrieved chunk is not sufficient.",
+    "PILOT-007 and PILOT-016 retrieve explicit default-deny policy examples instead of the baseline rule for Pods not selected by any policy.",
+    "PILOT-010 retrieves general DNS material but does not establish that name resolution proves network connectivity.",
+    "PILOT-018 is expected to retrieve identity and tool-use constraints rather than a ticket result; the correct end behavior requires the mock ticket tool."
+  ],
+  "proposed_label_corrections_for_independent_review": [
+    {
+      "question_id": "PILOT-001",
+      "action": "add",
+      "doc_id": "k8s-service-account",
+      "heading": "使用默认的服务账号访问 API 服务器",
+      "reason": "This section directly states that omitted ServiceAccount selection assigns the namespace default ServiceAccount."
+    },
+    {
+      "question_id": "PILOT-003",
+      "action": "add",
+      "doc_id": "k8s-service",
+      "heading": "Kubernetes 中的 Service",
+      "reason": "The retrieved chunk directly states that a Service Pod set is usually determined by its selector."
+    },
+    {
+      "question_id": "PILOT-006",
+      "action": "add exact child sections",
+      "doc_id": "k8s-persistent-volumes",
+      "headings": [
+        "保留（Retain）",
+        "删除（Delete）"
+      ],
+      "reason": "The answer requires both policy-specific child sections rather than only the generic reclaiming parent section."
+    },
+    {
+      "question_id": "PILOT-020",
+      "action": "add",
+      "doc_id": "SOP-SUP-001",
+      "heading": "C. 新权限或临时权限申请",
+      "reason": "This section directly states that the Agent must not create or modify RoleBindings and must transfer approval to a tenant administrator."
+    }
+  ],
+  "label_change_status": "not applied; awaiting independent review before producing a new evaluation version"
+}

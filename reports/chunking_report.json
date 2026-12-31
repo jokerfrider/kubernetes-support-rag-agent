@@ -1,0 +1,44 @@
+{
+  "pipeline_version": "1.0.0",
+  "parameters": {
+    "min_chars": 1,
+    "max_chars": 800,
+    "overlap_chars": 100
+  },
+  "source_documents": 10,
+  "chunks": 376,
+  "sections": 270,
+  "external_documents": 8,
+  "synthetic_documents": 2,
+  "characters": {
+    "min": 18,
+    "mean": 453.26,
+    "median": 467.5,
+    "p95": 777,
+    "max": 799
+  },
+  "chunks_per_document": {
+    "SOP-SUP-001": 16,
+    "SOP-SUP-002": 13,
+    "k8s-dns-service": 17,
+    "k8s-network-policies": 25,
+    "k8s-persistent-volumes": 77,
+    "k8s-pods": 30,
+    "k8s-rbac": 56,
+    "k8s-service": 55,
+    "k8s-service-account": 25,
+    "k8s-volumes": 62
+  },
+  "sections_per_document": {
+    "SOP-SUP-001": 16,
+    "SOP-SUP-002": 13,
+    "k8s-dns-service": 12,
+    "k8s-network-policies": 19,
+    "k8s-persistent-volumes": 56,
+    "k8s-pods": 23,
+    "k8s-rbac": 33,
+    "k8s-service": 41,
+    "k8s-service-account": 13,
+    "k8s-volumes": 44
+  }
+}

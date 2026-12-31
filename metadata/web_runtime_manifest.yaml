@@ -1,0 +1,78 @@
+web_runtime:
+  id: local-support-web-v1
+  version: 1.0.0
+  created_at: "2026-12-31"
+  status: demo-ready
+  bind_address: 127.0.0.1
+  port: 8010
+  frontend:
+    technology: single-file-html-css-javascript
+    build_step_required: false
+  backend:
+    technology: fastapi
+    version: 0.168.3
+    uvicorn_version: 0.58.0
+  session:
+    storage: in-process-memory
+    audit_directory: data/sessions
+    restart_invalidates_session: true
+  features:
+    - tenant-selection
+    - dynamic-tenant-examples
+    - responsive-sidebar-drawer
+    - create-session
+    - rag-chat
+    - follow-up-context
+    - tool-receipt-display
+    - source-display
+    - refusal-source-folding
+    - safety-status-display
+    - safety-verification-display
+    - semantic-design-tokens
+    - keyboard-focus-states
+    - accessible-live-regions
+    - clear-session
+    - health-check
+  security:
+    local_only_bind: true
+    mock_identity_only: true
+    read_only_tools_only: true
+    external_api_called: false
+  validation:
+    unit_tests: 33
+    homepage_http: 200
+    health_status: ok
+    tool_api_smoke: passed
+    rag_api_smoke:
+      route: rag
+      citations_valid: true
+      source_count: 3
+      verification_passed: true
+      elapsed_ms: 9362.290
+    browser_smoke:
+      status: passed
+      desktop_viewport: 1440x900
+      mobile_viewport: 390x844
+      tenant_examples_dynamic: true
+      tenant_switch_invalidates_session: true
+      localized_route_labels: true
+      refusal_search_record_collapsed: true
+      ticket_tool_receipt_rendered: true
+      rag_citation_and_sources_rendered: true
+      mobile_drawer_opens_and_closes: true
+      mobile_demo_action_flow: passed
+      horizontal_overflow: false
+      focus_return_verified: true
+    static_style_floor:
+      actionable_findings: 0
+      remaining_finding: hallmark-css-stamp-only
+      contrast_checks: passed
+  files:
+    config_sha256: ea075465fa41988504c358a547ef62823de23da397f98c3268b9aad1f2938d15
+    backend_sha256: e38ace1c8e2d8b693b8f2ebd675a6fe02f9e61094ee6e0a514f7ed2f0157155f
+    start_script_sha256: b9ea190e46d67f7db50ff199e5ae8aa26501d56985ffa87908c8705fe95a5775
+    demo_start_script_sha256: 790f84828093cb5361cad84f375e55717d69faa99b4d8bdec62928ae695b6607
+    demo_requirements_sha256: e8337b9d4eeedc71a1e4504f3f187cf461575bd305d41a79e7aa228db9438eb8
+    frontend_sha256: 71f0fc829144c2e6d36caff263837aa17f56ae60d8aeb3eb4716581907548f65
+    requirements_sha256: b2aec5ec8664a30b5f7132e49bf356225ee60a4bde864021c268308a23973930
+    usage_doc_sha256: 5d026d31471c36b03e0dc0a3c73dc793060ca789ed1da4b008b197d6eecb1a70

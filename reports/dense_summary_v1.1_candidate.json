@@ -1,0 +1,49 @@
+{
+  "baseline": "dense",
+  "version": "1.0.0",
+  "model": {
+    "model_id": "BAAI/bge-small-zh-v1.5",
+    "license": "MIT",
+    "pooling": "cls",
+    "normalization": "l2",
+    "query_instruction": "为这个句子生成表示以用于检索相关文章："
+  },
+  "parameters": {
+    "max_length": 512,
+    "batch_size": 16,
+    "device": "cpu",
+    "max_k": 10,
+    "include_history": false
+  },
+  "corpus_chunks": 376,
+  "embedding_dimension": 512,
+  "questions_total": 20,
+  "questions_evaluated": 18,
+  "timing": {
+    "model_load_seconds": 8.266,
+    "corpus_embedding_seconds": 11.574,
+    "query_embedding_p50_ms": 7.965,
+    "query_embedding_p95_ms": 9.988
+  },
+  "metrics": {
+    "@1": {
+      "section_recall_macro": 0.208333,
+      "section_hit_rate": 0.388889,
+      "chunk_recall_macro": 0.191667
+    },
+    "@3": {
+      "section_recall_macro": 0.291667,
+      "section_hit_rate": 0.388889,
+      "chunk_recall_macro": 0.244444
+    },
+    "@5": {
+      "section_recall_macro": 0.458333,
+      "section_hit_rate": 0.555556,
+      "chunk_recall_macro": 0.360185
+    },
+    "ranking": {
+      "section_mrr": 0.434259,
+      "chunk_mrr": 0.434259
+    }
+  }
+}

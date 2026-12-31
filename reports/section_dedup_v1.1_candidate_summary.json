@@ -1,0 +1,43 @@
+{
+  "baseline": "bm25_section_dedup",
+  "version": "1.0.0",
+  "parameters": {
+    "candidate_top_k": 20,
+    "output_top_k": 10,
+    "dedup_key": [
+      "doc_id",
+      "section_id"
+    ],
+    "bm25_k1": 1.5,
+    "bm25_b": 0.75
+  },
+  "corpus_chunks": 376,
+  "questions_total": 20,
+  "questions_evaluated": 18,
+  "timing": {
+    "query_retrieval_p50_ms": 9.612,
+    "query_retrieval_p95_ms": 13.967
+  },
+  "deduplication": {
+    "input_candidates": 400,
+    "returned_candidates": 200,
+    "removed_duplicate_section_candidates": 49
+  },
+  "metrics": {
+    "@1": {
+      "section_recall_macro": 0.247222,
+      "section_hit_rate": 0.444444
+    },
+    "@3": {
+      "section_recall_macro": 0.434259,
+      "section_hit_rate": 0.722222
+    },
+    "@5": {
+      "section_recall_macro": 0.54537,
+      "section_hit_rate": 0.833333
+    },
+    "ranking": {
+      "section_mrr": 0.584722
+    }
+  }
+}

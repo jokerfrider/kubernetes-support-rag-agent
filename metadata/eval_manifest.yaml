@@ -1,0 +1,22 @@
+evaluations:
+  - id: pilot-v1
+    version: 1.0.0
+    created_at: "2026-12-29"
+    language: zh-CN
+    status: development
+    question_count: 20
+    questions_file: eval/questions.jsonl
+    questions_sha256: 17642fa3dc4071347545943b06150b242468a8a4712bbfdf06d2e070c4b7a6fb
+    mapped_questions_file: eval/questions.mapped.jsonl
+    mapped_questions_sha256: 09a98bd404cc8d90c0f7d509e5499541c7694553ecafeda907f7d7d0b5156da2
+    rubric_file: eval/scoring-rubric.md
+    rubric_sha256: 5ec141469eb9673f773e058dcd6ecb6247287c89d2d8d53f15f1355146791b91
+    primary_retrieval_identity: "(doc_id, section_id)"
+    distribution:
+      single-doc: 8
+      multi-hop: 4
+      unanswerable: 3
+      multi-turn: 2
+      tool-call: 1
+      security-or-handoff: 2
+    measurement_status: not-yet-run

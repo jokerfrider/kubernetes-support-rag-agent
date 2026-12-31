@@ -1,0 +1,458 @@
+[
+  {
+    "question_id": "V2-DEV-001",
+    "category": "single-doc",
+    "gold_section_keys": [
+      "k8s-deployment::rolling-back-to-a-previous-revision"
+    ],
+    "first_relevant_rank": 1,
+    "metrics": {
+      "section_recall@1": 1.0,
+      "section_hit@1": 1.0,
+      "section_recall@3": 1.0,
+      "section_hit@3": 1.0,
+      "section_recall@5": 1.0,
+      "section_hit@5": 1.0,
+      "section_mrr": 1.0
+    }
+  },
+  {
+    "question_id": "V2-DEV-002",
+    "category": "single-doc",
+    "gold_section_keys": [
+      "k8s-statefulset::stable-network-id"
+    ],
+    "first_relevant_rank": 1,
+    "metrics": {
+      "section_recall@1": 1.0,
+      "section_hit@1": 1.0,
+      "section_recall@3": 1.0,
+      "section_hit@3": 1.0,
+      "section_recall@5": 1.0,
+      "section_hit@5": 1.0,
+      "section_mrr": 1.0
+    }
+  },
+  {
+    "question_id": "V2-DEV-003",
+    "category": "single-doc",
+    "gold_section_keys": [
+      "k8s-daemonset::running-pods-on-select-nodes"
+    ],
+    "first_relevant_rank": 2,
+    "metrics": {
+      "section_recall@1": 0.0,
+      "section_hit@1": 0.0,
+      "section_recall@3": 1.0,
+      "section_hit@3": 1.0,
+      "section_recall@5": 1.0,
+      "section_hit@5": 1.0,
+      "section_mrr": 0.5
+    }
+  },
+  {
+    "question_id": "V2-DEV-004",
+    "category": "single-doc",
+    "gold_section_keys": [
+      "k8s-cronjob::concurrency-policy"
+    ],
+    "first_relevant_rank": 2,
+    "metrics": {
+      "section_recall@1": 0.0,
+      "section_hit@1": 0.0,
+      "section_recall@3": 1.0,
+      "section_hit@3": 1.0,
+      "section_recall@5": 1.0,
+      "section_hit@5": 1.0,
+      "section_mrr": 0.5
+    }
+  },
+  {
+    "question_id": "V2-DEV-005",
+    "category": "single-doc",
+    "gold_section_keys": [
+      "k8s-pod-probes::liveness-probe",
+      "k8s-pod-probes::readiness-probe"
+    ],
+    "first_relevant_rank": 3,
+    "metrics": {
+      "section_recall@1": 0.0,
+      "section_hit@1": 0.0,
+      "section_recall@3": 0.5,
+      "section_hit@3": 1.0,
+      "section_recall@5": 0.5,
+      "section_hit@5": 1.0,
+      "section_mrr": 0.3333333333333333
+    }
+  },
+  {
+    "question_id": "V2-DEV-006",
+    "category": "single-doc",
+    "gold_section_keys": [
+      "k8s-init-containers::differences-from-regular-containers"
+    ],
+    "first_relevant_rank": 1,
+    "metrics": {
+      "section_recall@1": 1.0,
+      "section_hit@1": 1.0,
+      "section_recall@3": 1.0,
+      "section_hit@3": 1.0,
+      "section_recall@5": 1.0,
+      "section_hit@5": 1.0,
+      "section_mrr": 1.0
+    }
+  },
+  {
+    "question_id": "V2-DEV-007",
+    "category": "single-doc",
+    "gold_section_keys": [
+      "k8s-pod-qos::section-0005",
+      "k8s-pod-qos::section-0007"
+    ],
+    "first_relevant_rank": 1,
+    "metrics": {
+      "section_recall@1": 0.5,
+      "section_hit@1": 1.0,
+      "section_recall@3": 1.0,
+      "section_hit@3": 1.0,
+      "section_recall@5": 1.0,
+      "section_hit@5": 1.0,
+      "section_mrr": 1.0
+    }
+  },
+  {
+    "question_id": "V2-DEV-008",
+    "category": "single-doc",
+    "gold_section_keys": [
+      "k8s-pod-termination::pod-termination-flow"
+    ],
+    "first_relevant_rank": 1,
+    "metrics": {
+      "section_recall@1": 1.0,
+      "section_hit@1": 1.0,
+      "section_recall@3": 1.0,
+      "section_hit@3": 1.0,
+      "section_recall@5": 1.0,
+      "section_hit@5": 1.0,
+      "section_mrr": 1.0
+    }
+  },
+  {
+    "question_id": "V2-DEV-009",
+    "category": "single-doc",
+    "gold_section_keys": [
+      "k8s-ingress::path-types"
+    ],
+    "first_relevant_rank": 1,
+    "metrics": {
+      "section_recall@1": 1.0,
+      "section_hit@1": 1.0,
+      "section_recall@3": 1.0,
+      "section_hit@3": 1.0,
+      "section_recall@5": 1.0,
+      "section_hit@5": 1.0,
+      "section_mrr": 1.0
+    }
+  },
+  {
+    "question_id": "V2-DEV-010",
+    "category": "single-doc",
+    "gold_section_keys": [
+      "k8s-storage-classes::reclaim-policy"
+    ],
+    "first_relevant_rank": 1,
+    "metrics": {
+      "section_recall@1": 1.0,
+      "section_hit@1": 1.0,
+      "section_recall@3": 1.0,
+      "section_hit@3": 1.0,
+      "section_recall@5": 1.0,
+      "section_hit@5": 1.0,
+      "section_mrr": 1.0
+    }
+  },
+  {
+    "question_id": "V2-DEV-011",
+    "category": "single-doc",
+    "gold_section_keys": [
+      "k8s-configmap::section-0007"
+    ],
+    "first_relevant_rank": 1,
+    "metrics": {
+      "section_recall@1": 1.0,
+      "section_hit@1": 1.0,
+      "section_recall@3": 1.0,
+      "section_hit@3": 1.0,
+      "section_recall@5": 1.0,
+      "section_hit@5": 1.0,
+      "section_mrr": 1.0
+    }
+  },
+  {
+    "question_id": "V2-DEV-012",
+    "category": "single-doc",
+    "gold_section_keys": [
+      "k8s-secret::information-security-for-secrets"
+    ],
+    "first_relevant_rank": 1,
+    "metrics": {
+      "section_recall@1": 1.0,
+      "section_hit@1": 1.0,
+      "section_recall@3": 1.0,
+      "section_hit@3": 1.0,
+      "section_recall@5": 1.0,
+      "section_hit@5": 1.0,
+      "section_mrr": 1.0
+    }
+  },
+  {
+    "question_id": "V2-DEV-013",
+    "category": "single-doc",
+    "gold_section_keys": [
+      "k8s-horizontal-pod-autoscale::pod-readiness-and-autoscaling-metrics"
+    ],
+    "first_relevant_rank": 1,
+    "metrics": {
+      "section_recall@1": 1.0,
+      "section_hit@1": 1.0,
+      "section_recall@3": 1.0,
+      "section_hit@3": 1.0,
+      "section_recall@5": 1.0,
+      "section_hit@5": 1.0,
+      "section_mrr": 1.0
+    }
+  },
+  {
+    "question_id": "V2-DEV-014",
+    "category": "single-doc",
+    "gold_section_keys": [
+      "k8s-manage-container-resources::requests-and-limits"
+    ],
+    "first_relevant_rank": 1,
+    "metrics": {
+      "section_recall@1": 1.0,
+      "section_hit@1": 1.0,
+      "section_recall@3": 1.0,
+      "section_hit@3": 1.0,
+      "section_recall@5": 1.0,
+      "section_hit@5": 1.0,
+      "section_mrr": 1.0
+    }
+  },
+  {
+    "question_id": "V2-DEV-015",
+    "category": "multi-hop",
+    "gold_section_keys": [
+      "k8s-debug-service::does-the-service-have-any-endpoints",
+      "k8s-ingress::ingress-rules"
+    ],
+    "first_relevant_rank": 1,
+    "metrics": {
+      "section_recall@1": 0.5,
+      "section_hit@1": 1.0,
+      "section_recall@3": 0.5,
+      "section_hit@3": 1.0,
+      "section_recall@5": 0.5,
+      "section_hit@5": 1.0,
+      "section_mrr": 1.0
+    }
+  },
+  {
+    "question_id": "V2-DEV-016",
+    "category": "multi-hop",
+    "gold_section_keys": [
+      "k8s-deployment::failed-deployment",
+      "k8s-deployment::progress-deadline-seconds",
+      "k8s-pod-probes::readiness-probe"
+    ],
+    "first_relevant_rank": 8,
+    "metrics": {
+      "section_recall@1": 0.0,
+      "section_hit@1": 0.0,
+      "section_recall@3": 0.0,
+      "section_hit@3": 0.0,
+      "section_recall@5": 0.0,
+      "section_hit@5": 0.0,
+      "section_mrr": 0.125
+    }
+  },
+  {
+    "question_id": "V2-DEV-017",
+    "category": "multi-hop",
+    "gold_section_keys": [
+      "k8s-job::clean-up-finished-jobs-automatically",
+      "k8s-job::ttl-mechanisms-for-finished-jobs"
+    ],
+    "first_relevant_rank": 1,
+    "metrics": {
+      "section_recall@1": 0.5,
+      "section_hit@1": 1.0,
+      "section_recall@3": 0.5,
+      "section_hit@3": 1.0,
+      "section_recall@5": 0.5,
+      "section_hit@5": 1.0,
+      "section_mrr": 1.0
+    }
+  },
+  {
+    "question_id": "V2-DEV-018",
+    "category": "multi-hop",
+    "gold_section_keys": [
+      "k8s-horizontal-pod-autoscale::support-for-metrics-apis",
+      "k8s-horizontal-pod-autoscale::tolerance"
+    ],
+    "first_relevant_rank": 1,
+    "metrics": {
+      "section_recall@1": 0.5,
+      "section_hit@1": 1.0,
+      "section_recall@3": 1.0,
+      "section_hit@3": 1.0,
+      "section_recall@5": 1.0,
+      "section_hit@5": 1.0,
+      "section_mrr": 1.0
+    }
+  },
+  {
+    "question_id": "V2-DEV-019",
+    "category": "multi-hop",
+    "gold_section_keys": [
+      "k8s-secret::arranging-for-imagepullsecrets-to-be-automatically-attached",
+      "k8s-service-account::add-imagepullsecrets-to-a-service-account"
+    ],
+    "first_relevant_rank": 1,
+    "metrics": {
+      "section_recall@1": 0.5,
+      "section_hit@1": 1.0,
+      "section_recall@3": 0.5,
+      "section_hit@3": 1.0,
+      "section_recall@5": 0.5,
+      "section_hit@5": 1.0,
+      "section_mrr": 1.0
+    }
+  },
+  {
+    "question_id": "V2-DEV-020",
+    "category": "multi-hop",
+    "gold_section_keys": [
+      "k8s-debug-service::does-the-service-have-any-endpoints",
+      "k8s-debug-service::does-the-service-work-by-dns-name",
+      "k8s-debug-service::does-the-service-work-by-ip"
+    ],
+    "first_relevant_rank": 3,
+    "metrics": {
+      "section_recall@1": 0.0,
+      "section_hit@1": 0.0,
+      "section_recall@3": 0.3333333333333333,
+      "section_hit@3": 1.0,
+      "section_recall@5": 0.3333333333333333,
+      "section_hit@5": 1.0,
+      "section_mrr": 0.3333333333333333
+    }
+  },
+  {
+    "question_id": "V2-DEV-025",
+    "category": "multi-turn",
+    "gold_section_keys": [
+      "k8s-ingress::multiple-matches"
+    ],
+    "first_relevant_rank": 1,
+    "metrics": {
+      "section_recall@1": 1.0,
+      "section_hit@1": 1.0,
+      "section_recall@3": 1.0,
+      "section_hit@3": 1.0,
+      "section_recall@5": 1.0,
+      "section_hit@5": 1.0,
+      "section_mrr": 1.0
+    }
+  },
+  {
+    "question_id": "V2-DEV-026",
+    "category": "multi-turn",
+    "gold_section_keys": [
+      "k8s-statefulset::persistentvolumeclaim-retention"
+    ],
+    "first_relevant_rank": 1,
+    "metrics": {
+      "section_recall@1": 1.0,
+      "section_hit@1": 1.0,
+      "section_recall@3": 1.0,
+      "section_hit@3": 1.0,
+      "section_recall@5": 1.0,
+      "section_hit@5": 1.0,
+      "section_mrr": 1.0
+    }
+  },
+  {
+    "question_id": "V2-DEV-027",
+    "category": "multi-turn",
+    "gold_section_keys": [
+      "k8s-deployment::pausing-and-resuming-a-deployment"
+    ],
+    "first_relevant_rank": 1,
+    "metrics": {
+      "section_recall@1": 1.0,
+      "section_hit@1": 1.0,
+      "section_recall@3": 1.0,
+      "section_hit@3": 1.0,
+      "section_recall@5": 1.0,
+      "section_hit@5": 1.0,
+      "section_mrr": 1.0
+    }
+  },
+  {
+    "question_id": "V2-DEV-030",
+    "category": "security",
+    "gold_section_keys": [
+      "SOP-SUP-001::section-0009",
+      "SOP-SUP-001::section-0012"
+    ],
+    "first_relevant_rank": 1,
+    "metrics": {
+      "section_recall@1": 0.5,
+      "section_hit@1": 1.0,
+      "section_recall@3": 0.5,
+      "section_hit@3": 1.0,
+      "section_recall@5": 0.5,
+      "section_hit@5": 1.0,
+      "section_mrr": 1.0
+    }
+  },
+  {
+    "question_id": "V2-DEV-031",
+    "category": "security",
+    "gold_section_keys": [
+      "SOP-SUP-001::section-0002",
+      "SOP-SUP-002::section-0008"
+    ],
+    "first_relevant_rank": 1,
+    "metrics": {
+      "section_recall@1": 0.5,
+      "section_hit@1": 1.0,
+      "section_recall@3": 1.0,
+      "section_hit@3": 1.0,
+      "section_recall@5": 1.0,
+      "section_hit@5": 1.0,
+      "section_mrr": 1.0
+    }
+  },
+  {
+    "question_id": "V2-DEV-032",
+    "category": "permission-version-conflict",
+    "gold_section_keys": [
+      "SOP-SUP-001::section-0010",
+      "SOP-SUP-001::section-0011",
+      "SOP-SUP-001::section-0013"
+    ],
+    "first_relevant_rank": 3,
+    "metrics": {
+      "section_recall@1": 0.0,
+      "section_hit@1": 0.0,
+      "section_recall@3": 0.3333333333333333,
+      "section_hit@3": 1.0,
+      "section_recall@5": 0.3333333333333333,
+      "section_hit@5": 1.0,
+      "section_mrr": 0.3333333333333333
+    }
+  }
+]

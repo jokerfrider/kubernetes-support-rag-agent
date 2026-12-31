@@ -1,0 +1,317 @@
+metric_correction:
+  effective_date: "2026-12-30"
+  primary_identity: "(doc_id, section_id)"
+  legacy_metric_status: superseded
+  corrected_baseline_report: reports/corrected_metrics/baseline_comparison.json
+  corrected_baseline_report_sha256: 47f9f82f020a30c34a3f211a8dfc89e33240b504fb07ad69f4b175027ecb3eed
+  decision_report: reports/corrected_retrieval_decision.json
+  decision_report_sha256: c9dea7bea81c1d70c9309163c3ba66c8f9313b9946dc291211b2056970ce9ff3
+
+retrieval_runs:
+  - id: bm25-baseline-v1
+    version: 1.0.0
+    created_at: "2026-12-29"
+    method: bm25
+    status: completed
+    config_file: config/bm25.yaml
+    config_sha256: 904a3c67f3dda04247ceaa0a7add65a2c123009ee51839bd16df36d8826dae92
+    tokenizer_file: src/tokenizer.py
+    tokenizer_sha256: 9e07a006a12cb374c63d2f1d1e620cc0ad6458e91f0b11681b80b9d16db3388b
+    implementation_file: src/bm25.py
+    implementation_sha256: 3f8e8960c1feb8f7cea2b29e30f7d8c52a61ba83dc20f135ccd7c046ad568e53
+    runner_file: scripts/run_bm25_baseline.py
+    runner_sha256: 9dd73276f1c6d77febcaa35f1414d3a7dcc39be99025fa9884374590b1f4222b
+    results_file: reports/bm25_results.jsonl
+    results_sha256: 9d0e58070a3b43aa8c8f49d555a40d62be8fee809c0548fd519f7dc917605cec
+    summary_file: reports/bm25_summary.json
+    summary_sha256: 72779f353ea16836c978425f3e8cbbcb064d873114575d98e388fce4f22deecd
+    manual_review_file: reports/bm25_manual_review.csv
+    manual_review_sha256: 5405985b0dc588f0e8263ce9ee9fabf2bbdd05cb69a08a1f22dcdbca8b46ef32
+    ai_review_file: reports/bm25_ai_review.csv
+    ai_review_sha256: e5fba65d4af598de3bba19f36d3f38da55d122fa6b1a153a23b9d03a9614532a
+    ai_review_summary_file: reports/bm25_ai_review_summary.json
+    ai_review_summary_sha256: 4ec7c17b275c0de1b14f9f04c05c8d5f82f9966920ac99973aadb9112dcfea6c
+    corpus_chunks: 376
+    questions_total: 20
+    questions_evaluated: 18
+    metrics:
+      section_recall@1: 0.185185
+      section_hit_rate@1: 0.277778
+      section_recall@3: 0.333333
+      section_hit_rate@3: 0.555556
+      section_recall@5: 0.458333
+      section_hit_rate@5: 0.722222
+      section_mrr: 0.449140
+      chunk_recall@1: 0.166667
+      chunk_recall@3: 0.263889
+      chunk_recall@5: 0.379630
+      chunk_mrr: 0.449140
+
+  - id: bm25-label-sensitivity-v1.1-candidate
+    version: 1.1.0
+    created_at: "2026-12-29"
+    method: bm25
+    status: completed-on-candidate-labels
+    evaluation_status: pending-independent-review
+    runner_sha256: dc77ef0a4dc222d31cda0efd8c339283a44c7f5a14af6a86d32749ef7ea9473a
+    results_file: reports/bm25_results_v1.1_candidate.jsonl
+    results_sha256: e4de3b835bea0ea5fb7004a6465e501feda0b263aafa471b8f81ed36241f3b42
+    summary_file: reports/bm25_summary_v1.1_candidate.json
+    summary_sha256: 6e4686cdd1a9e3becc2efd6db037d2437b8a55ca46318bcf6a5a720876798f1d
+    metrics:
+      section_recall@1: 0.250000
+      section_hit_rate@1: 0.444444
+      section_recall@3: 0.412037
+      section_hit_rate@3: 0.666667
+      section_recall@5: 0.523148
+      section_hit_rate@5: 0.833333
+      section_mrr: 0.580093
+
+  - id: bge-small-zh-v1.5-dense-v1
+    version: 1.0.0
+    created_at: "2026-12-29"
+    method: dense
+    status: completed
+    model_id: BAAI/bge-small-zh-v1.5
+    model_manifest: metadata/model_manifest.yaml
+    model_manifest_sha256: 7a3f77c09d90969350b00b2325b6f770d90984e145d155cf0474eaf434fc4c55
+    config_sha256: 3f9a16d8dd213d36e609e822ec39c168ab9249e9c70c3fcc40ccb2920932e269
+    implementation_sha256: db3a657b6d299185d95cecf5b28e4fb5922704b960a43d0ad7688f8924da3604
+    runner_sha256: 460e4ac52271c4b443905e3fe4f66d78f950a1680a9307c50cc14f32f2aa22ce
+    embeddings_file: data/processed/bge_small_zh_v1_5_embeddings.npy
+    embeddings_sha256: 737a470c61d100c144210c030bcaf19c13105fc17b78349fe3f7145e378965fb
+    results_file: reports/dense_results.jsonl
+    results_sha256: 66f66fdcdad60fe08098504b46d81459ed71e70400680a727ccc94eadbb51ea3
+    summary_file: reports/dense_summary.json
+    summary_sha256: 8d3cf00e3b2c1c4b1cd8a2f0adc65b7c59f78038f08c3803860044e02ac443a5
+    metrics:
+      section_recall@1: 0.171296
+      section_hit_rate@1: 0.277778
+      section_recall@3: 0.268519
+      section_hit_rate@3: 0.333333
+      section_recall@5: 0.421296
+      section_hit_rate@5: 0.500000
+      section_mrr: 0.350926
+
+  - id: bge-small-zh-v1.5-dense-label-sensitivity-v1.1-candidate
+    version: 1.1.0
+    created_at: "2026-12-29"
+    method: dense
+    status: completed-on-candidate-labels
+    evaluation_status: pending-independent-review
+    results_file: reports/dense_results_v1.1_candidate.jsonl
+    results_sha256: 4acbb6b70514aeed1defcf2e1eb54cabd029b2b70ea7ff994366220b061fe817
+    summary_file: reports/dense_summary_v1.1_candidate.json
+    summary_sha256: 431032a35fd24c23659f2448b46f2de780307e71679e413396511a9e78cdef39
+    metrics:
+      section_recall@1: 0.208333
+      section_hit_rate@1: 0.388889
+      section_recall@3: 0.291667
+      section_hit_rate@3: 0.388889
+      section_recall@5: 0.458333
+      section_hit_rate@5: 0.555556
+      section_mrr: 0.434259
+
+  - id: lexical-vs-dense-comparison-v1
+    version: 1.0.0
+    created_at: "2026-12-29"
+    comparison_file: reports/retrieval_baseline_comparison.json
+    comparison_sha256: 9c8c6bccd46e439b0a52d3155a84852e7854f7d31037f5416725864c27c7454e
+    conclusion: BM25 is stronger on the frozen pilot set; hybrid fusion remains a candidate experiment.
+
+  - id: hybrid-rrf-v1
+    version: 1.0.0
+    created_at: "2026-12-30"
+    method: hybrid_rrf
+    status: completed-not-selected
+    config_sha256: fa9c940230a961e4c8511e197c4d08f055a4cd7eaa4b76bca461118863ac85e8
+    fusion_implementation_sha256: 1213cd1e8a9ed8cc36cc207fbfc19efd61c0311555c4e534a2a86b701706c4ab
+    runner_sha256: b7541fc342b6c0b38375cbcbe37bf9029bbce4165d007dc5e7beeb25e75d7e98
+    results_file: reports/hybrid_rrf_results.jsonl
+    results_sha256: cfd54ee523a8780cdb0118cd9543bb987792b30a0e7de6cb26d2154217fd2787
+    summary_file: reports/hybrid_rrf_summary.json
+    summary_sha256: 8abb64632ceb99b55fd9539d8882667f443213ddce7aae615d6bde445884e534
+    metrics:
+      section_hit_rate@5: 0.555556
+      section_mrr: 0.438955
+
+  - id: hybrid-rrf-v1.1-candidate-sensitivity
+    version: 1.1.0
+    created_at: "2026-12-30"
+    method: hybrid_rrf
+    status: completed-on-candidate-labels
+    evaluation_status: pending-independent-review
+    results_file: reports/hybrid_rrf_results_v1.1_candidate.jsonl
+    results_sha256: 86bb41d38c90e106b5aa7dd42bfdd0d2bbf95e2a6c70f2a5dda950f130706f09
+    summary_file: reports/hybrid_rrf_summary_v1.1_candidate.json
+    summary_sha256: 9f2d2283033fe3a84ddf029f2787ca5b9afbb4b22ec9756b81e4e2771e4f34bd
+    metrics:
+      section_hit_rate@5: 0.666667
+      section_mrr: 0.577844
+
+  - id: hybrid-rrf-vs-bm25-comparison-v1
+    version: 1.0.0
+    created_at: "2026-12-30"
+    comparison_file: reports/hybrid_rrf_comparison.json
+    comparison_sha256: 372a02a75e81a5e695df4c1b55f715309ac8c9c81adf9d8053354a6ae5257a3b
+    selected_default: false
+    conclusion: Equal-weight RRF was not better than BM25 and is retained only as a documented negative experiment.
+
+  - id: document-qualified-metric-audit-v1
+    version: 1.0.0
+    created_at: "2026-12-30"
+    method: metric-audit
+    status: completed
+    implementation_sha256: 5aabb925807fbe33e9f532a1cda30cb5226175c993427c9036047ae412085e8e
+    runner_sha256: 04937e1021aa30b9c04e94721f19cab4943bb2ba79822cae859617648e69ce42
+    report: reports/corrected_metrics/baseline_comparison.json
+    report_sha256: 47f9f82f020a30c34a3f211a8dfc89e33240b504fb07ad69f4b175027ecb3eed
+
+  - id: bm25-section-dedup-pilot-v1
+    version: 1.0.0
+    created_at: "2026-12-30"
+    method: bm25_section_dedup
+    status: pilot-default
+    evaluation: frozen-1.0.0
+    config_sha256: a9ddbf466e31f69fa2ef573030feb249647be421475120ea2e1965c32f3333a7
+    implementation_sha256: 1318a905e4a6a3c464e7fb168d29b38c5be5c9607d38c789ba1bf1ff6e0686d2
+    runner_sha256: dabc065d894d5d2c432623160e2a70fac971106656c3fa04f3e3a06f64b1417e
+    results_file: reports/section_dedup_results.jsonl
+    results_sha256: 1f10784280d13af432d7201ee4abb39a55157ce98a0e46c4354168849c2b647b
+    summary_file: reports/section_dedup_summary.json
+    summary_sha256: 4e35fc36c11faadf6e89882a51f11b4369065e7c2323a1b51f7371d9248163b1
+    paired_analysis_file: reports/section_dedup_paired_analysis.json
+    paired_analysis_sha256: 26ea02c01fb5d8efb0efb52a33687d9442aa4cb94b26547521dd4c709a1a18e3
+    metrics:
+      section_recall@5: 0.509259
+      section_hit_rate@5: 0.777778
+      section_mrr: 0.456944
+    bootstrap:
+      hit@5_95_interval: [0.0, 0.166667]
+      mrr_95_interval: [0.0, 0.018783]
+
+  - id: bm25-section-dedup-v1.1-candidate-sensitivity
+    version: 1.1.0
+    created_at: "2026-12-30"
+    method: bm25_section_dedup
+    status: completed-on-candidate-labels
+    evaluation_status: pending-independent-review
+    results_file: reports/section_dedup_v1.1_candidate_results.jsonl
+    summary_file: reports/section_dedup_v1.1_candidate_summary.json
+    summary_sha256: 8ea2b373a28d1d8bb6e1a184accc8742186ed1ea534c0598fb27eb015bf7721b
+    paired_analysis_file: reports/section_dedup_v1.1_candidate_paired_analysis.json
+    metrics:
+      section_recall@5: 0.545370
+      section_hit_rate@5: 0.833333
+      section_mrr: 0.584722
+
+  - id: bm25-plain-v2-development
+    version: 1.0.0
+    created_at: "2026-12-30"
+    method: bm25_plain
+    status: completed-development-only
+    evaluation: enterprise-support-v2-independent-2.1.0
+    split: development
+    corpus: kubernetes-enterprise-support-v2
+    questions_file: eval/questions_v2_reviewed.jsonl
+    questions_sha256: 9c656e45790d44138d5b2c837510457eee6f86a9243a7557fa07bba3f5a65d43
+    chunks_file: data/processed/chunks_v2.jsonl
+    chunks_sha256: 1f777996df77f3fcf860bee46c19e2bc11ef1137f5a33b6665c902f1e4101bbd
+    implementation_sha256: 04a51126f46e4993fe834150b4056a3014ed8261b6ff54e384f387a662d15df8
+    runner_sha256: f84e6cd10bd58e13985628922878bd490a0c1bce784cc9aed16bcbd89ad79c2a
+    results_file: reports/bm25_plain_v2_development_results.jsonl
+    results_sha256: 01d098d566257e3eed11c820275b04a57d59d4fc4bcaf74ca34502cad5e387f7
+    summary_file: reports/bm25_plain_v2_development_summary.json
+    summary_sha256: 0b11660e5d91083c214caa2c63fa9fa1568a525c6ede417ed422587e1308e3ffb
+    metrics:
+      section_recall@5: 0.814103
+      section_hit_rate@5: 0.961538
+      section_mrr: 0.844551
+
+  - id: bm25-section-dedup-v2-development
+    version: 1.0.0
+    created_at: "2026-12-30"
+    method: bm25_section_dedup
+    status: completed-development-only
+    evaluation: enterprise-support-v2-independent-2.1.0
+    split: development
+    corpus: kubernetes-enterprise-support-v2
+    config_sha256: a9ddbf466e31f69fa2ef573030feb249647be421475120ea2e1965c32f3333a7
+    implementation_sha256: 04a51126f46e4993fe834150b4056a3014ed8261b6ff54e384f387a662d15df8
+    runner_sha256: f84e6cd10bd58e13985628922878bd490a0c1bce784cc9aed16bcbd89ad79c2a
+    results_file: reports/bm25_section_dedup_v2_development_results.jsonl
+    results_sha256: 8a43c61c95053263a66453c8b2436a6c703d751d95870a790e0cd308d51ce4a6
+    summary_file: reports/bm25_section_dedup_v2_development_summary.json
+    summary_sha256: 861d623a23f97648cabe5facd9eed6e2049c6f4ea4ad789ceb5228e0e1f30434
+    paired_analysis_file: reports/bm25_v2_development_dedup_paired_analysis.json
+    paired_analysis_sha256: b9977ccdf9bf0e8c03adce121c2daecd535847eea6924bffa351e2fba1f9ed20
+    metrics:
+      section_recall@5: 0.814103
+      section_hit_rate@5: 0.961538
+      section_mrr: 0.850962
+    locked_set_run: false
+
+  - id: bm25-v2-development-comparison
+    version: 1.0.0
+    created_at: "2026-12-30"
+    comparison_file: reports/bm25_v2_development_comparison.json
+    comparison_sha256: 9dc942e35a2e84a5c8e76e9576e03d43f2e1fe4475d18b7dd0d2bb454622449b
+    decision: keep-bm25-section-dedup-as-unmodified-pilot-default
+
+  - id: bm25-context-prefix-ablation-v2-development
+    version: 1.0.0
+    created_at: "2026-12-30"
+    method: bm25_context_prefix_ablation
+    status: completed-development-only
+    evaluation: enterprise-support-v2-independent-2.1.0
+    split: development
+    corpus: kubernetes-enterprise-support-v2
+    inspiration:
+      repository: bojieli/ai-agent-book
+      modules:
+        - chapter3/contextual-retrieval
+        - skills/rag-pipeline
+    config_sha256: f072d1af94db5fe1945a253115df9f0f3981cec365b736157d42a43f54bcc347
+    runner_sha256: 3bc216e721d2039b15a9c7daccc360745382797a7712361cff9e239f923c8cf6
+    report: reports/bm25_v2_development_context_prefix_ablation.json
+    report_sha256: c2ae4bdf6f8965bfbbd1bbb3b41abb36d0be19de6d4fa4bc5a250de836c23add
+    decision: keep-section-path-body-as-default
+    locked_set_run: false
+    observed_changes:
+      body_only:
+        hit@5_delta: 0.038462
+        mrr_delta: -0.001603
+      title_section_path_body:
+        recall@5_delta: 0.019230
+        hit@5_delta: 0.0
+        mrr_delta: 0.0
+
+  - id: sag2-like-local-no-jev-v2-development
+    version: 1.0.0
+    created_at: "2026-12-30"
+    method: sag2_like_local_no_jev
+    status: completed-development-only
+    evaluation: enterprise-support-v2-independent-2.1.0
+    split: development
+    corpus: kubernetes-enterprise-support-v2
+    inspiration:
+      repository: Zleap-AI/SAG-Benchmark
+      license: MIT
+      module: sag2
+    config_sha256: 0d7b482525fd506e634a19cb455134af254ca15e5361ede84678b160ea32ee33
+    implementation_sha256: b5977de005df0b92cfd01224b20881a679e5674313d4f804972ad4e1580e904c
+    runner_sha256: 9193531e5f34bf2be475082c72eb6f67d23c4ea85a1933161bb9ec6b90d07729
+    report: reports/sag2_like_v2_development.json
+    report_sha256: 7a4c586e1c922fde042a1898e665a0c56a6bbc6744ce278ca20c5b40fb1f673a
+    decision: do-not-adopt-local-expansion
+    full_sag2_jev_run: false
+    locked_set_run: false
+    observed_changes:
+      one_hop:
+        hit@5_delta: 0.0
+        recall@5_delta: 0.0
+        mrr_delta: 0.001602
+      two_hop:
+        hit@5_delta: 0.0
+        recall@5_delta: 0.0
+        mrr_delta: 0.001602

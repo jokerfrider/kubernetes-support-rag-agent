@@ -1,0 +1,44 @@
+corpus:
+  id: kubernetes-enterprise-support-v2
+  status: frozen
+  frozen_at: "2026-12-30"
+  upstream_repository: https://github.com/kubernetes/website
+  upstream_commit: fc02bc0bda7b2fd5571538c4e29ed66cd8d2e640
+  upstream_tree_sha: 9c0a56945c3dd2c605a5b6cabe3fd7751ab794e9
+  external_license: CC-BY-4.0
+  external_documents: 40
+  synthetic_documents: 2
+  total_documents: 42
+  chunks: 1188
+  sections: 810
+  chunking:
+    max_chars: 800
+    overlap_chars: 100
+    heading_aware: true
+  files:
+    selection: metadata/sources.v2.selection.yaml
+    selection_sha256: af56251795508cc333da82d74529b5c22188c6b95a82e4329bae95c797193d2a
+    sources: metadata/sources.v2.yaml
+    sources_sha256: b4db1649ebd24e6b91eb2ea4bdd164a643de7cedbb1bc1576a486a980b2af9aa
+    raw_manifest: metadata/corpus_v2_manifest.yaml
+    raw_manifest_sha256: 9b80268077ab22602942b735f9f44041d22c6a22e5eb435a5bb762bb35b8eaec
+    license: data/raw/kubernetes-v2/fc02bc0bda7b2fd5571538c4e29ed66cd8d2e640/LICENSE
+    license_sha256: 9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411
+    attribution: data/raw/kubernetes-v2/fc02bc0bda7b2fd5571538c4e29ed66cd8d2e640/ATTRIBUTION.md
+    attribution_sha256: bbe8c114828d30b95aa0013848cda5af40ba97349860914293ce35eea62aae11
+    chunks: data/processed/chunks_v2.jsonl
+    chunks_sha256: 1f777996df77f3fcf860bee46c19e2bc11ef1137f5a33b6665c902f1e4101bbd
+    chunking_report: reports/chunking_report_v2.json
+    chunking_report_sha256: 2927c20b19a694caf2eb82ac1817a0e959cb5bc7db614b36c8a55f57afe07e69
+  constraints:
+    v1_modified: false
+    retrieval_experiment_started: development-only
+    locked_retrieval_experiment_started: false
+    evaluation_questions_created: true
+    evaluation_dataset: eval/questions_v2_draft.jsonl
+    evaluation_dataset_sha256: bec3e1cc12c51e1ae3a9dd3192a08bb387f57b44564950c929bfb9900f9386d4
+    evaluation_status: ai-drafted-pending-independent-review
+    freeze_rule: >-
+      The raw documents and chunking output must not change while independent
+      questions and block-level evidence are being written.
+

@@ -1,0 +1,30 @@
+dataset:
+  id: enterprise-support-v2-independent
+  version: 2.1.0-reviewed-ai
+  status: ai-assisted-reviewed-user-approved-for-development
+  frozen_for_review_at: '2026-12-30'
+  questions: 48
+  development: 32
+  locked: 16
+  categories:
+    multi-hop: 10
+    multi-turn: 4
+    permission-version-conflict: 2
+    security: 3
+    single-doc: 20
+    tool-call: 3
+    unanswerable: 6
+  source_yaml: eval/questions_v2_reviewed.yaml
+  source_yaml_sha256: 1f8e0db05a92aaaa52c828755475330c39fba1b3635df66bcc0de80e07900f94
+  questions_jsonl: eval/questions_v2_reviewed.jsonl
+  questions_jsonl_sha256: 9c656e45790d44138d5b2c837510457eee6f86a9243a7557fa07bba3f5a65d43
+  corpus_chunks: data/processed/chunks_v2.jsonl
+  corpus_chunks_sha256: 1f777996df77f3fcf860bee46c19e2bc11ef1137f5a33b6665c902f1e4101bbd
+  retrieval_experiment_run: development-only
+  locked_retrieval_experiment_run: false
+  development_comparison: reports/bm25_v2_development_comparison.json
+  development_comparison_sha256: 9dc942e35a2e84a5c8e76e9576e03d43f2e1fe4475d18b7dd0d2bb454622449b
+  independent_review_completed: false
+  user_approved_for_progression: true
+  review_evidence: external-local-review-workbook-not-redistributed
+  review_evidence_sha256: f98ea19cd7f2ea1fb6235e40018ce3e2f560d8f3364c1a795acbfafda0e70b0d

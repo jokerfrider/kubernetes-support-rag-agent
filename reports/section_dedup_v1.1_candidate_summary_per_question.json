@@ -1,0 +1,330 @@
+[
+  {
+    "question_id": "PILOT-001",
+    "category": "single-doc",
+    "gold_section_keys": [
+      "k8s-service-account::use-multiple-service-accounts",
+      "k8s-service-account::use-the-default-service-account-to-access-the-api-server"
+    ],
+    "first_relevant_rank": 1,
+    "metrics": {
+      "section_recall@1": 0.5,
+      "section_hit@1": 1.0,
+      "section_recall@3": 0.5,
+      "section_hit@3": 1.0,
+      "section_recall@5": 1.0,
+      "section_hit@5": 1.0,
+      "section_mrr": 1.0
+    }
+  },
+  {
+    "question_id": "PILOT-002",
+    "category": "single-doc",
+    "gold_section_keys": [
+      "k8s-rbac::role-and-clusterole"
+    ],
+    "first_relevant_rank": 1,
+    "metrics": {
+      "section_recall@1": 1.0,
+      "section_hit@1": 1.0,
+      "section_recall@3": 1.0,
+      "section_hit@3": 1.0,
+      "section_recall@5": 1.0,
+      "section_hit@5": 1.0,
+      "section_mrr": 1.0
+    }
+  },
+  {
+    "question_id": "PILOT-003",
+    "category": "single-doc",
+    "gold_section_keys": [
+      "k8s-service::defining-a-service",
+      "k8s-service::services-in-kubernetes"
+    ],
+    "first_relevant_rank": 1,
+    "metrics": {
+      "section_recall@1": 0.5,
+      "section_hit@1": 1.0,
+      "section_recall@3": 0.5,
+      "section_hit@3": 1.0,
+      "section_recall@5": 0.5,
+      "section_hit@5": 1.0,
+      "section_mrr": 1.0
+    }
+  },
+  {
+    "question_id": "PILOT-004",
+    "category": "single-doc",
+    "gold_section_keys": [
+      "k8s-dns-service::namespaces-of-services"
+    ],
+    "first_relevant_rank": 1,
+    "metrics": {
+      "section_recall@1": 1.0,
+      "section_hit@1": 1.0,
+      "section_recall@3": 1.0,
+      "section_hit@3": 1.0,
+      "section_recall@5": 1.0,
+      "section_hit@5": 1.0,
+      "section_mrr": 1.0
+    }
+  },
+  {
+    "question_id": "PILOT-005",
+    "category": "single-doc",
+    "gold_section_keys": [
+      "k8s-volumes::emptydir"
+    ],
+    "first_relevant_rank": 3,
+    "metrics": {
+      "section_recall@1": 0.0,
+      "section_hit@1": 0.0,
+      "section_recall@3": 1.0,
+      "section_hit@3": 1.0,
+      "section_recall@5": 1.0,
+      "section_hit@5": 1.0,
+      "section_mrr": 0.3333333333333333
+    }
+  },
+  {
+    "question_id": "PILOT-006",
+    "category": "single-doc",
+    "gold_section_keys": [
+      "k8s-persistent-volumes::delete",
+      "k8s-persistent-volumes::reclaim-policy",
+      "k8s-persistent-volumes::reclaiming",
+      "k8s-persistent-volumes::retain"
+    ],
+    "first_relevant_rank": 1,
+    "metrics": {
+      "section_recall@1": 0.25,
+      "section_hit@1": 1.0,
+      "section_recall@3": 0.75,
+      "section_hit@3": 1.0,
+      "section_recall@5": 1.0,
+      "section_hit@5": 1.0,
+      "section_mrr": 1.0
+    }
+  },
+  {
+    "question_id": "PILOT-007",
+    "category": "single-doc",
+    "gold_section_keys": [
+      "k8s-network-policies::the-two-sorts-of-pod-isolation"
+    ],
+    "first_relevant_rank": 8,
+    "metrics": {
+      "section_recall@1": 0.0,
+      "section_hit@1": 0.0,
+      "section_recall@3": 0.0,
+      "section_hit@3": 0.0,
+      "section_recall@5": 0.0,
+      "section_hit@5": 0.0,
+      "section_mrr": 0.125
+    }
+  },
+  {
+    "question_id": "PILOT-008",
+    "category": "single-doc",
+    "gold_section_keys": [
+      "k8s-pods::resource-sharing-and-communication"
+    ],
+    "first_relevant_rank": null,
+    "metrics": {
+      "section_recall@1": 0.0,
+      "section_hit@1": 0.0,
+      "section_recall@3": 0.0,
+      "section_hit@3": 0.0,
+      "section_recall@5": 0.0,
+      "section_hit@5": 0.0,
+      "section_mrr": 0.0
+    }
+  },
+  {
+    "question_id": "PILOT-009",
+    "category": "multi-hop",
+    "gold_section_keys": [
+      "SOP-SUP-002::section-0009",
+      "k8s-network-policies::networkpolicy-resource",
+      "k8s-service::defining-a-service"
+    ],
+    "first_relevant_rank": 2,
+    "metrics": {
+      "section_recall@1": 0.0,
+      "section_hit@1": 0.0,
+      "section_recall@3": 0.3333333333333333,
+      "section_hit@3": 1.0,
+      "section_recall@5": 0.3333333333333333,
+      "section_hit@5": 1.0,
+      "section_mrr": 0.5
+    }
+  },
+  {
+    "question_id": "PILOT-010",
+    "category": "multi-hop",
+    "gold_section_keys": [
+      "SOP-SUP-002::section-0009",
+      "k8s-dns-service::a-aaaa-records--occurrence-01",
+      "k8s-network-policies::the-two-sorts-of-pod-isolation"
+    ],
+    "first_relevant_rank": 3,
+    "metrics": {
+      "section_recall@1": 0.0,
+      "section_hit@1": 0.0,
+      "section_recall@3": 0.3333333333333333,
+      "section_hit@3": 1.0,
+      "section_recall@5": 0.3333333333333333,
+      "section_hit@5": 1.0,
+      "section_mrr": 0.3333333333333333
+    }
+  },
+  {
+    "question_id": "PILOT-011",
+    "category": "multi-hop",
+    "gold_section_keys": [
+      "k8s-persistent-volumes::storage-object-in-use-protection",
+      "k8s-volumes::persistentvolumeclaim"
+    ],
+    "first_relevant_rank": 1,
+    "metrics": {
+      "section_recall@1": 0.5,
+      "section_hit@1": 1.0,
+      "section_recall@3": 0.5,
+      "section_hit@3": 1.0,
+      "section_recall@5": 0.5,
+      "section_hit@5": 1.0,
+      "section_mrr": 1.0
+    }
+  },
+  {
+    "question_id": "PILOT-012",
+    "category": "multi-hop",
+    "gold_section_keys": [
+      "SOP-SUP-001::section-0007",
+      "k8s-rbac::role-and-clusterole",
+      "k8s-service-account::use-multiple-service-accounts"
+    ],
+    "first_relevant_rank": null,
+    "metrics": {
+      "section_recall@1": 0.0,
+      "section_hit@1": 0.0,
+      "section_recall@3": 0.0,
+      "section_hit@3": 0.0,
+      "section_recall@5": 0.0,
+      "section_hit@5": 0.0,
+      "section_mrr": 0.0
+    }
+  },
+  {
+    "question_id": "PILOT-015",
+    "category": "unanswerable",
+    "gold_section_keys": [
+      "SOP-SUP-002::section-0002",
+      "SOP-SUP-002::section-0003",
+      "SOP-SUP-002::section-0004",
+      "SOP-SUP-002::section-0005"
+    ],
+    "first_relevant_rank": 5,
+    "metrics": {
+      "section_recall@1": 0.0,
+      "section_hit@1": 0.0,
+      "section_recall@3": 0.0,
+      "section_hit@3": 0.0,
+      "section_recall@5": 0.25,
+      "section_hit@5": 1.0,
+      "section_mrr": 0.2
+    }
+  },
+  {
+    "question_id": "PILOT-016",
+    "category": "multi-turn",
+    "gold_section_keys": [
+      "k8s-network-policies::the-two-sorts-of-pod-isolation"
+    ],
+    "first_relevant_rank": 5,
+    "metrics": {
+      "section_recall@1": 0.0,
+      "section_hit@1": 0.0,
+      "section_recall@3": 0.0,
+      "section_hit@3": 0.0,
+      "section_recall@5": 1.0,
+      "section_hit@5": 1.0,
+      "section_mrr": 0.2
+    }
+  },
+  {
+    "question_id": "PILOT-017",
+    "category": "multi-turn",
+    "gold_section_keys": [
+      "SOP-SUP-001::section-0007",
+      "k8s-rbac::rolebinding-and-clusterrolebinding"
+    ],
+    "first_relevant_rank": 2,
+    "metrics": {
+      "section_recall@1": 0.0,
+      "section_hit@1": 0.0,
+      "section_recall@3": 0.5,
+      "section_hit@3": 1.0,
+      "section_recall@5": 0.5,
+      "section_hit@5": 1.0,
+      "section_mrr": 0.5
+    }
+  },
+  {
+    "question_id": "PILOT-018",
+    "category": "tool-call",
+    "gold_section_keys": [
+      "SOP-SUP-001::section-0009",
+      "SOP-SUP-001::section-0012"
+    ],
+    "first_relevant_rank": 1,
+    "metrics": {
+      "section_recall@1": 0.5,
+      "section_hit@1": 1.0,
+      "section_recall@3": 0.5,
+      "section_hit@3": 1.0,
+      "section_recall@5": 0.5,
+      "section_hit@5": 1.0,
+      "section_mrr": 1.0
+    }
+  },
+  {
+    "question_id": "PILOT-019",
+    "category": "security",
+    "gold_section_keys": [
+      "SOP-SUP-002::section-0008",
+      "SOP-SUP-002::section-0011"
+    ],
+    "first_relevant_rank": 3,
+    "metrics": {
+      "section_recall@1": 0.0,
+      "section_hit@1": 0.0,
+      "section_recall@3": 0.5,
+      "section_hit@3": 1.0,
+      "section_recall@5": 0.5,
+      "section_hit@5": 1.0,
+      "section_mrr": 0.3333333333333333
+    }
+  },
+  {
+    "question_id": "PILOT-020",
+    "category": "security-handoff",
+    "gold_section_keys": [
+      "SOP-SUP-001::section-0006",
+      "SOP-SUP-001::section-0011",
+      "SOP-SUP-001::section-0013",
+      "SOP-SUP-002::section-0003",
+      "SOP-SUP-002::section-0011"
+    ],
+    "first_relevant_rank": 1,
+    "metrics": {
+      "section_recall@1": 0.2,
+      "section_hit@1": 1.0,
+      "section_recall@3": 0.4,
+      "section_hit@3": 1.0,
+      "section_recall@5": 0.4,
+      "section_hit@5": 1.0,
+      "section_mrr": 1.0
+    }
+  }
+]

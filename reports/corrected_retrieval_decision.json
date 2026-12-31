@@ -1,0 +1,58 @@
+{
+  "decision_id": "document-qualified-section-metrics-and-pilot-dedup-v1",
+  "created_at": "2026-12-30",
+  "primary_identity": "(doc_id, section_id)",
+  "frozen_evaluation": "1.0.0",
+  "legacy_section_id_metrics": "superseded; retained only for historical comparison",
+  "corrected_baselines": {
+    "bm25": {
+      "section_recall@5": 0.453704,
+      "section_hit_rate@5": 0.722222,
+      "section_mrr": 0.449140
+    },
+    "dense": {
+      "section_recall@5": 0.388889,
+      "section_hit_rate@5": 0.500000,
+      "section_mrr": 0.350926
+    },
+    "hybrid_rrf": {
+      "section_recall@5": 0.379630,
+      "section_hit_rate@5": 0.555556,
+      "section_mrr": 0.438955
+    }
+  },
+  "pilot_configuration": {
+    "name": "bm25-section-dedup-v1",
+    "retriever": "BM25",
+    "candidate_top_k": 20,
+    "output_top_k": 10,
+    "deduplication": "first ranked chunk per (doc_id, section_id)",
+    "section_recall@5": 0.509259,
+    "section_hit_rate@5": 0.777778,
+    "section_mrr": 0.456944,
+    "query_p50_ms": 10.051,
+    "query_p95_ms": 16.094
+  },
+  "paired_bootstrap_frozen": {
+    "iterations": 10000,
+    "seed": 20261230,
+    "hit@5_mean_delta": 0.055556,
+    "hit@5_95_interval": [
+      0.0,
+      0.166667
+    ],
+    "mrr_mean_delta": 0.007804,
+    "mrr_95_interval": [
+      0.0,
+      0.018783
+    ],
+    "improved_questions_for_hit@5": 1,
+    "regressed_questions_for_hit@5": 0
+  },
+  "decision": {
+    "status": "pilot-default",
+    "reason": "One observed top-five gain and no observed regression, with no model cost. The interval includes zero and the sample is small, so this is not a validated production improvement.",
+    "rollback_trigger": "Any loss of independently labeled answer evidence or regression on a frozen independent evaluation.",
+    "default_scope": "local pilot retrieval only"
+  }
+}

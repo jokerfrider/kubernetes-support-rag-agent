@@ -1,0 +1,24 @@
+dataset:
+  id: enterprise-support-v2-independent
+  version: 2.0.0-draft
+  status: ai-drafted-pending-independent-review
+  frozen_for_review_at: '2026-12-30'
+  questions: 48
+  development: 32
+  locked: 16
+  categories:
+    multi-hop: 10
+    multi-turn: 4
+    permission-version-conflict: 2
+    security: 3
+    single-doc: 20
+    tool-call: 3
+    unanswerable: 6
+  source_yaml: eval/questions_v2_draft.yaml
+  source_yaml_sha256: d3ad59f8b9991b736c4e8675cfb6ad7296d3e70ab550788b86ff7ed25f42c808
+  questions_jsonl: eval/questions_v2_draft.jsonl
+  questions_jsonl_sha256: bec3e1cc12c51e1ae3a9dd3192a08bb387f57b44564950c929bfb9900f9386d4
+  corpus_chunks: data/processed/chunks_v2.jsonl
+  corpus_chunks_sha256: 1f777996df77f3fcf860bee46c19e2bc11ef1137f5a33b6665c902f1e4101bbd
+  retrieval_experiment_run: false
+  independent_review_completed: false
